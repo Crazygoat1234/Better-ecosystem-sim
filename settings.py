@@ -1,0 +1,8 @@
+SCREEN_HEIGHT = 600
+SCREEN_WIDTH = 800
+
+TILE_SIZE = 32
+TERRAIN_COLOURS = {
+    "grass": (70,170,70),
+    "sand": (70,80,0)
+}
